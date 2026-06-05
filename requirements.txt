@@ -1,0 +1,3 @@
+aiogram==3.7.0
+yt-dlp==2024.4.9
+aiofiles==23.2.1
